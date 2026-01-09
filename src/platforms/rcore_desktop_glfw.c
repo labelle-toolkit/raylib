@@ -800,6 +800,14 @@ void *GetWindowHandle(void)
     return NULL;
 }
 
+// Get GLFW window handle (GLFWwindow pointer)
+// NOTE: This returns the internal GLFW window handle for integration with
+// libraries that need direct GLFW access (e.g., Dear ImGui with GLFW backend)
+void *GetGLFWWindow(void)
+{
+    return platform.handle;
+}
+
 // Get number of monitors
 int GetMonitorCount(void)
 {
